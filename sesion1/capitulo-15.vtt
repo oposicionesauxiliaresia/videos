@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:03.899 --> 00:00:08.507
+Con la clave copiada, vamos a probarla en EstudIA. La abro desde el portal del
+
+2
+00:00:08.537 --> 00:00:08.864
+curso.
+
+3
+00:00:09.440 --> 00:00:13.458
+Arriba a la derecha está el botón IA. Es igual en las tres aplicaciones.
+
+4
+00:00:14.035 --> 00:00:17.564
+Eliges el proveedor: OpenAI, Google o Anthropic.
+
+5
+00:00:18.143 --> 00:00:23.021
+Pegas la clave aquí. Se ve como puntos. Se guarda solo en este navegador, así que en
+
+6
+00:00:23.051 --> 00:00:25.592
+otro ordenador tendrás que pegarla otra vez.
+
+7
+00:00:26.170 --> 00:00:31.233
+Y eliges el modelo. Con GPT-6 Luna, que es económico, tienes suficiente.
+
+8
+00:00:31.814 --> 00:00:33.756
+Cierro. Ya está configurada.
+
+9
+00:00:34.337 --> 00:00:39.255
+Para conocer la pantalla sin gastar nada, pulsa «Ver un ejemplo». Funciona incluso
+
+10
+00:00:39.285 --> 00:00:39.859
+sin clave.
+
+11
+00:00:40.439 --> 00:00:45.266
+Trae unos apuntes y una conversación ya hecha. Fíjate en las marcas de cada cita:
+
+12
+00:00:45.296 --> 00:00:50.242
+unas están verificadas y otras no aparecen en el texto. Esa comprobación la hace el
+
+13
+00:00:50.272 --> 00:00:51.262
+código, no la IA.
+
+14
+00:00:51.841 --> 00:00:55.464
+Ahora escribo una pregunta corta, para probar que la clave responde.
+
+15
+00:00:56.044 --> 00:01:00.337
+Pregunto. Y antes de enviar nada, la aplicación me enseña lo que va a salir de mi
+
+16
+00:01:00.367 --> 00:01:02.204
+ordenador hacia el proveedor de IA.
+
+17
+00:01:02.785 --> 00:01:07.814
+Es el texto completo del prompt, con los fragmentos de los apuntes. Léelo una vez,
+
+18
+00:01:07.844 --> 00:01:12.502
+aunque solo sea para ver cómo está escrito: también es una clase de prompts.
+
+19
+00:01:13.083 --> 00:01:14.709
+Marco que lo he revisado y envío.
+
+20
+00:01:17.287 --> 00:01:22.444
+Y responde, con su cita comprobada. Con esto, la clave está lista. En la próxima
+
+21
+00:01:22.474 --> 00:01:24.972
+sesión la usaremos a fondo, con la ley.
+
+22
+00:01:26.153 --> 00:01:29.537
+Si no te ha respondido, casi siempre es una de estas cosas.
+
+23
+00:01:30.117 --> 00:01:35.103
+Si lees insufficient_quota, la clave es correcta pero no hay saldo. Vuelve al paso
+
+24
+00:01:35.133 --> 00:01:35.347
+dos.
+
+25
+00:01:35.928 --> 00:01:40.636
+Si dice que la clave es incorrecta, suele ser un espacio pegado al copiar. Borra el
+
+26
+00:01:40.666 --> 00:01:42.006
+campo y pégala de nuevo.
+
+27
+00:01:42.586 --> 00:01:46.942
+¿Tienes ChatGPT Plus? No sirve: la suscripción no incluye la API.
+
+28
+00:01:47.522 --> 00:01:51.702
+¿Has perdido la clave? No se recupera. Borra la antigua y crea otra.
+
+29
+00:01:52.283 --> 00:01:56.884
+Y si aún no la tienes, no te quedes atrás. Sigue el curso con los ejemplos de las
+
+30
+00:01:56.914 --> 00:01:59.343
+aplicaciones y créala antes de la sesión 2.
+
+31
+00:01:59.925 --> 00:02:03.495
+Si usas un ordenador compartido, borra la clave al terminar.

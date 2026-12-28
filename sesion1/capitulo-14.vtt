@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.917
+Quinto bloque. Vamos a crear tu clave, con tope de gasto desde el primer minuto.
+
+2
+00:00:08.498 --> 00:00:13.227
+¿Para qué sirve? Para tres aplicaciones. Son páginas web y llevan dentro los
+
+3
+00:00:13.257 --> 00:00:16.921
+prompts, los pasos y las comprobaciones. Tú pones la clave.
+
+4
+00:00:17.503 --> 00:00:21.697
+En la sesión 2 usaremos EstudIA, que responde sobre el texto que tú le das y
+
+5
+00:00:21.727 --> 00:00:22.809
+comprueba cada cita.
+
+6
+00:00:23.390 --> 00:00:28.242
+En la 3, ExamForge, que hace preguntas tipo test a partir de tus artículos.
+
+7
+00:00:28.825 --> 00:00:33.992
+Y en la 4, OráculoAuxiliar, que funciona sin clave. Solo la necesitas si quieres
+
+8
+00:00:34.022 --> 00:00:35.617
+generar preguntas nuevas.
+
+9
+00:00:36.200 --> 00:00:39.961
+En todas, la IA propone, el código comprueba y tú decides.
+
+10
+00:00:40.543 --> 00:00:45.808
+Antes de crearla, seis reglas. Primera: trátala como una tarjeta bancaria. Nunca en
+
+11
+00:00:45.838 --> 00:00:50.145
+un correo, en un chat, en una captura ni en un documento compartido.
+
+12
+00:00:50.726 --> 00:00:55.682
+Segunda: con tope de gasto. Tercera: sin recarga automática, que es la forma más
+
+13
+00:00:55.712 --> 00:00:57.988
+común de gastar de más sin enterarse.
+
+14
+00:00:58.569 --> 00:01:02.628
+Cuarta: ponle nombre. Si un día hay que anularla, sabrás cuál es.
+
+15
+00:01:03.210 --> 00:01:08.685
+Quinta: modelo económico. Y sexta: si alguien la ve, la borras y creas otra. Es
+
+16
+00:01:08.715 --> 00:01:10.357
+gratis y tarda segundos.
+
+17
+00:01:10.927 --> 00:01:15.677
+Vamos con los pasos. No los hago en mi cuenta, porque una clave no se enseña en un
+
+18
+00:01:15.707 --> 00:01:20.516
+vídeo; los sigues tú en la tuya, con estos esquemas. La pantalla real puede cambiar
+
+19
+00:01:20.546 --> 00:01:20.982
+un poco.
+
+20
+00:01:21.548 --> 00:01:27.219
+Uno. Entra en platform punto openai punto com. Es la plataforma de desarrollo, no
+
+21
+00:01:27.249 --> 00:01:30.950
+ChatGPT. Si ya usas ChatGPT, te vale la misma cuenta.
+
+22
+00:01:31.523 --> 00:01:37.219
+Dos. En Settings, Billing, añade un método de pago y carga el mínimo, cinco dólares.
+
+23
+00:01:37.249 --> 00:01:40.219
+Sin saldo, la clave existe pero no responde.
+
+24
+00:01:40.796 --> 00:01:45.963
+Y deja desactivada la recarga automática, Auto recharge. Compruébalo dos veces.
+
+25
+00:01:46.545 --> 00:01:51.009
+Con cinco dólares y un modelo económico tienes de sobra para el curso. Este gasto es
+
+26
+00:01:51.039 --> 00:01:52.774
+tuyo y va aparte de la matrícula.
+
+27
+00:01:53.354 --> 00:01:57.911
+Tres. En Limits, pon un presupuesto mensual de cinco dólares y un aviso por correo
+
+28
+00:01:57.941 --> 00:01:58.974
+al llegar a cuatro.
+
+29
+00:01:59.555 --> 00:02:03.497
+Cuatro. En API keys, crea la clave y llámala curso-oposiciones.
+
+30
+00:02:04.079 --> 00:02:08.961
+Empieza por sk-proj y se muestra una sola vez. Cópiala en ese momento y guárdala en
+
+31
+00:02:08.991 --> 00:02:11.683
+un gestor de contraseñas. No volverás a verla.
+
+32
+00:02:12.265 --> 00:02:16.804
+¿No quieres poner una tarjeta? Google ofrece una clave gratuita de Gemini. Se crea
+
+33
+00:02:16.834 --> 00:02:20.147
+en aistudio punto google punto com con una cuenta de Google.
+
+34
+00:02:20.729 --> 00:02:25.104
+Limita las peticiones por minuto y por día, pero para estudiar puede bastarte.
+
+35
+00:02:25.686 --> 00:02:30.255
+El precio puede ser tu contenido: en el nivel gratuito, Google puede usar lo que
+
+36
+00:02:30.285 --> 00:02:35.085
+envías para mejorar sus productos. En la Unión Europea se aplican otras condiciones,
+
+37
+00:02:35.115 --> 00:02:37.098
+así que léelas el día que la crees.
+
+38
+00:02:37.679 --> 00:02:42.706
+Nosotros enviaremos leyes y bases publicadas, que ya son públicas. Y nunca datos
+
+39
+00:02:42.736 --> 00:02:45.109
+personales, sea cual sea el proveedor.
