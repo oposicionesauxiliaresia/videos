@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vídeos del curso · Oposiciones de auxiliar administrativo con IA</title>
+<meta name="description" content="Las cuatro sesiones del curso en 79 capítulos cortos, en abierto y con subtítulos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f7f7f5;--surface:#fff;--border:#e4e3df;--text:#1a1916;--muted:#66645e;--c:#1a1916}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+a{color:#1a4fd8}
+header{background:#1a1916;color:#fff;padding:22px 24px}
+header .in,main,footer{max-width:1240px;margin:0 auto}
+header a{color:#a9bdff;font-size:13px;font-weight:600;text-decoration:none}
+h1{font:800 clamp(1.3rem,3vw,1.9rem)/1.2 'Sora',sans-serif;letter-spacing:-.02em;margin-top:6px}
+header p{color:#bbb;font-size:14px;margin-top:4px}
+main{padding:22px 24px 48px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:600 13.5px 'Inter',sans-serif;padding:9px 15px;border-radius:99px;border:1px solid #cccbc6;background:var(--surface);color:var(--text);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.w{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:20px;align-items:start}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;display:block}
+h2{font:800 1.25rem/1.3 'Sora',sans-serif;margin-top:14px}
+.k{font-size:12.5px;font-weight:600;color:var(--c);margin-top:12px}.k+h2{margin-top:2px}
+.act{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:12px;font-size:13.5px}
+.act button{font:600 13px 'Inter',sans-serif;padding:8px 14px;border-radius:99px;border:1px solid #cccbc6;background:var(--surface);color:var(--text);cursor:pointer}
+.act button:disabled{opacity:.4;cursor:default}.act a{font-weight:600;text-decoration:none}
+ol{list-style:none;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:auto;max-height:72vh}
+li+li{border-top:1px solid var(--border)}
+li button{width:100%;display:grid;grid-template-columns:26px 1fr auto;gap:8px;text-align:left;font:500 14px/1.4 'Inter',sans-serif;color:var(--text);background:none;border:0;padding:11px 14px;cursor:pointer}
+li button:hover{background:#faf9f7}
+li button[aria-current=true]{background:#f0efeb;font-weight:600;box-shadow:inset 4px 0 var(--c)}
+li .n{color:var(--c);font-weight:700}li .d{color:var(--muted);font-size:12.5px;font-weight:500}
+:focus-visible{outline:2px solid #1a4fd8;outline-offset:2px}li button:focus-visible{outline-offset:-3px}
+footer{padding:0 24px 36px;font-size:13px;color:var(--muted)}
+@media(max-width:900px){.w{grid-template-columns:minmax(0,1fr)}main{padding:16px 16px 36px}ol{max-height:none}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="https://oposicionesauxiliaresia.github.io/">← Portal del curso</a>
+<h1>Vídeos del curso</h1><p>Cuatro sesiones en 79 capítulos cortos. En abierto y con subtítulos.</p></div></header>
+<main>
+<div class="tabs" id="tabs" role="group" aria-label="Sesiones"></div>
+<div class="w"><div>
+<video id="v" controls playsinline preload="metadata"></video>
+<p class="k" id="k"></p><h2 id="t"></h2>
+<div class="act"><button id="ant">← Anterior</button><button id="sig">Siguiente →</button>
+<label><input type="checkbox" id="seg" checked> Seguir con el siguiente capítulo</label>
+<a id="pre">Presentación de la sesión</a><a id="des" download>Descargar el capítulo</a></div>
+</div><ol id="l"></ol></div>
+</main>
+<footer>Fernando Borrás Rocher · Locución con voz sintética. Los textos legales proceden de la Agencia Estatal Boletín Oficial del Estado; solo tiene valor oficial lo publicado en el diario. OráculoAuxiliar, la aplicación que se ve en la sesión 4, pide contraseña.</footer>
+<script>
+const $=i=>document.getElementById(i),C=['#1a1916','#1a4fd8','#6429a8','#c2186b'],m=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+let D,s=0,c=0;
+function pon(a,b,play,url=true){
+  s=a;c=b;const S=D[s],x=S.c[c],f=`sesion${s+1}/capitulo-${String(c+1).padStart(2,'0')}`,v=$('v');
+  document.documentElement.style.setProperty('--c',C[s]);
+  [...$('tabs').children].forEach((e,i)=>e.setAttribute('aria-pressed',i===s));
+  $('l').replaceChildren(...S.c.map((y,i)=>{const li=document.createElement('li'),e=document.createElement('button');
+    for(const [k,t] of [['n',i+1],['',y.t],['d',m(y.d)]]){const q=document.createElement('span');q.className=k;q.textContent=t;e.append(q)}
+    if(i===c)e.setAttribute('aria-current','true');e.onclick=()=>pon(s,i,true);li.append(e);return li}));
+  const L=$('l'),y=L.children[c];L.scrollTop=y.offsetTop-L.offsetTop-60;
+  const visible=[...v.textTracks].some(t=>t.mode==='showing');
+  v.replaceChildren();v.src=f+'.mp4';const t=document.createElement('track');
+  Object.assign(t,{kind:'subtitles',srclang:'es',label:'Español',src:f+'.vtt',default:visible});v.append(t);
+  $('k').textContent=`Sesión ${s+1} · ${S.t} · Capítulo ${c+1} de ${S.c.length}`;$('t').textContent=x.t;
+  $('des').href=f+'.mp4';$('pre').href=`https://oposicionesauxiliaresia.github.io/sesion${s+1}/`;
+  $('ant').disabled=!s&&!c;$('sig').disabled=s===D.length-1&&c===S.c.length-1;
+  document.title=`${x.t} · Sesión ${s+1}`;
+  if(url)history.replaceState(null,'',`?sesion=${s+1}&capitulo=${c+1}`);
+  if(play)v.play().catch(()=>{});
+}
+const sig=()=>c+1<D[s].c.length?pon(s,c+1,true):s+1<D.length&&pon(s+1,0,true);
+$('sig').onclick=sig;$('ant').onclick=()=>c?pon(s,c-1,true):s&&pon(s-1,D[s-1].c.length-1,true);
+$('v').onended=()=>$('seg').checked&&sig();
+fetch('capitulos.json').then(r=>r.json()).then(j=>{D=j.sesiones;
+  $('tabs').replaceChildren(...D.map((x,i)=>{const e=document.createElement('button');e.textContent=`${i+1}. ${x.t} · ${Math.round(x.c.reduce((a,y)=>a+y.d,0)/60)} min`;e.onclick=()=>pon(i,0,false);return e}));
+  const q=new URLSearchParams(location.search),a=Math.min(Math.max((+q.get('sesion')||1)-1,0),3),b=Math.min(Math.max((+q.get('capitulo')||1)-1,0),D[a].c.length-1);
+  pon(a,b,false,false);
+}).catch(()=>{$('t').textContent='No se ha podido cargar la lista de capítulos. Recarga la página.'});
+</script>
+</body>
+</html>

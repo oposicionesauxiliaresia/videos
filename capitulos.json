@@ -1,0 +1,340 @@
+{
+ "sesiones": [
+  {
+   "t": "Fundamentos: la IA para opositar",
+   "c": [
+    {
+     "t": "El curso y lo que vas a conseguir",
+     "d": 154
+    },
+    {
+     "t": "Diez palabras que verás en todas partes",
+     "d": 159
+    },
+    {
+     "t": "Qué hay detrás de un chat de IA",
+     "d": 180
+    },
+    {
+     "t": "Dónde falla y qué se ha medido",
+     "d": 145
+    },
+    {
+     "t": "Prueba en directo: con la ley y sin ella",
+     "d": 157
+    },
+    {
+     "t": "Cuánto cuesta: suscripción, clave y tokens",
+     "d": 164
+    },
+    {
+     "t": "Haz la cuenta",
+     "d": 106
+    },
+    {
+     "t": "Prompts para estudiar",
+     "d": 235
+    },
+    {
+     "t": "Cuatro encargos en acción",
+     "d": 199
+    },
+    {
+     "t": "Comprobar en el BOE",
+     "d": 192
+    },
+    {
+     "t": "Tres atajos del BOE para opositores",
+     "d": 119
+    },
+    {
+     "t": "Leer un artículo difícil",
+     "d": 149
+    },
+    {
+     "t": "Corrige una respuesta de verdad",
+     "d": 150
+    },
+    {
+     "t": "Tu clave, paso a paso",
+     "d": 167
+    },
+    {
+     "t": "Prueba la clave en EstudIA",
+     "d": 125
+    },
+    {
+     "t": "Una hora de estudio con IA, minuto a minuto",
+     "d": 126
+    },
+    {
+     "t": "Preguntas que surgen siempre",
+     "d": 126
+    },
+    {
+     "t": "Tu ficha de opositor y cierre",
+     "d": 125
+    }
+   ]
+  },
+  {
+   "t": "Del boletín al temario",
+   "c": [
+    {
+     "t": "De un anuncio a tu primer tema",
+     "d": 105
+    },
+    {
+     "t": "Dónde se publica cada convocatoria",
+     "d": 176
+    },
+    {
+     "t": "Encuentra la tuya en el BOE",
+     "d": 247
+    },
+    {
+     "t": "¿Y si se lo pregunto a la IA?",
+     "d": 114
+    },
+    {
+     "t": "Leer unas bases: los siete datos",
+     "d": 150
+    },
+    {
+     "t": "La convocatoria del Estado, en directo",
+     "d": 259
+    },
+    {
+     "t": "El anexo equivocado y la solicitud",
+     "d": 169
+    },
+    {
+     "t": "Contar el plazo sin fallar",
+     "d": 167
+    },
+    {
+     "t": "Del plazo cerrado al día del examen",
+     "d": 137
+    },
+    {
+     "t": "Resumir unas bases con IA",
+     "d": 211
+    },
+    {
+     "t": "El mismo puesto, reglas distintas",
+     "d": 137
+    },
+    {
+     "t": "Tu tabla de temas comunes",
+     "d": 182
+    },
+    {
+     "t": "De un epígrafe a lo que hay que estudiar",
+     "d": 147
+    },
+    {
+     "t": "EstudIA: tus apuntes y la búsqueda",
+     "d": 131
+    },
+    {
+     "t": "EstudIA: el tutor",
+     "d": 161
+    },
+    {
+     "t": "EstudIA: practicar y ver el progreso",
+     "d": 119
+    },
+    {
+     "t": "Preguntas que surgen siempre",
+     "d": 102
+    },
+    {
+     "t": "Qué te llevas",
+     "d": 49
+    }
+   ]
+  },
+  {
+   "t": "Del temario al examen",
+   "c": [
+    {
+     "t": "Primero se mira el examen",
+     "d": 121
+    },
+    {
+     "t": "Tres preguntas oficiales",
+     "d": 178
+    },
+    {
+     "t": "Tres preguntas oficiales más",
+     "d": 190
+    },
+    {
+     "t": "Dónde están los exámenes y qué cae",
+     "d": 141
+    },
+    {
+     "t": "Seis trampas con un solo artículo",
+     "d": 153
+    },
+    {
+     "t": "Escribe tu primera pregunta a mano",
+     "d": 121
+    },
+    {
+     "t": "ExamForge: material y ajustes",
+     "d": 124
+    },
+    {
+     "t": "Diez preguntas, en directo",
+     "d": 159
+    },
+    {
+     "t": "Preguntas defectuosas",
+     "d": 140
+    },
+    {
+     "t": "Que la IA busque el defecto",
+     "d": 111
+    },
+    {
+     "t": "Tres oficiales con trampa fina",
+     "d": 135
+    },
+    {
+     "t": "Cómo leer una pregunta cuando corre el reloj",
+     "d": 120
+    },
+    {
+     "t": "La tabla que evita más fallos",
+     "d": 98
+    },
+    {
+     "t": "Un supuesto en cuatro pasos",
+     "d": 123
+    },
+    {
+     "t": "La solución, artículo a artículo",
+     "d": 206
+    },
+    {
+     "t": "Que la IA critique tu respuesta",
+     "d": 121
+    },
+    {
+     "t": "Ofimática: la fórmula se prueba",
+     "d": 106
+    },
+    {
+     "t": "El registro de errores",
+     "d": 104
+    },
+    {
+     "t": "Una hora de estudio con este método",
+     "d": 84
+    },
+    {
+     "t": "Preguntas que surgen siempre",
+     "d": 152
+    },
+    {
+     "t": "Qué te llevas",
+     "d": 47
+    }
+   ]
+  },
+  {
+   "t": "OráculoAuxiliar",
+   "c": [
+    {
+     "t": "De tus oposiciones a tu calendario",
+     "d": 98
+    },
+    {
+     "t": "Entra con tu contraseña",
+     "d": 89
+    },
+    {
+     "t": "Elige tus oposiciones",
+     "d": 104
+    },
+    {
+     "t": "Tu plan: qué estudiar primero",
+     "d": 154
+    },
+    {
+     "t": "Cuatro oposiciones a la vez",
+     "d": 90
+    },
+    {
+     "t": "Comprueba la app contra tus bases",
+     "d": 99
+    },
+    {
+     "t": "Un tema por dentro: entender y leer la ley",
+     "d": 183
+    },
+    {
+     "t": "Infografía, vídeo y pódcast",
+     "d": 145
+    },
+    {
+     "t": "Practicar: el fallo enseña si lees el artículo",
+     "d": 132
+    },
+    {
+     "t": "Los psicotécnicos",
+     "d": 97
+    },
+    {
+     "t": "Un simulacro con las reglas de tu examen",
+     "d": 113
+    },
+    {
+     "t": "Leer el resultado: la nota y la penalización",
+     "d": 106
+    },
+    {
+     "t": "¿Contestar o dejar en blanco?",
+     "d": 161
+    },
+    {
+     "t": "Un simulacro se estudia dos veces",
+     "d": 118
+    },
+    {
+     "t": "Corregimos tres preguntas juntos",
+     "d": 149
+    },
+    {
+     "t": "Preguntas nuevas con IA y límites de la app",
+     "d": 131
+    },
+    {
+     "t": "Una sesión completa, de principio a fin",
+     "d": 131
+    },
+    {
+     "t": "El examen completo, en casa",
+     "d": 115
+    },
+    {
+     "t": "Revisar el plan cada mes",
+     "d": 80
+    },
+    {
+     "t": "Tu semana y tu calendario",
+     "d": 161
+    },
+    {
+     "t": "Preguntas que surgen siempre",
+     "d": 167
+    },
+    {
+     "t": "Lo que te llevas del curso",
+     "d": 67
+    }
+   ]
+  }
+ ]
+}
