@@ -1,0 +1,173 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.665
+Segundo bloque: cuánto cuesta. Hay dos formas de pagar la IA y se confunden
+
+2
+00:00:07.695 --> 00:00:08.544
+constantemente.
+
+3
+00:00:09.125 --> 00:00:14.621
+La suscripción es la aplicación de chat: ChatGPT, Gemini o Claude. Unos veinte euros
+
+4
+00:00:14.651 --> 00:00:19.951
+al mes, la uses mucho o poco. Es cómoda para conversar, y hay versiones gratuitas
+
+5
+00:00:19.981 --> 00:00:20.872
+más limitadas.
+
+6
+00:00:21.453 --> 00:00:26.220
+La clave de API funciona de otra manera. Pagas por la cantidad de texto que se
+
+7
+00:00:26.250 --> 00:00:28.742
+procesa. Si un mes no estudias, no pagas.
+
+8
+00:00:29.324 --> 00:00:34.027
+Atención a esto, porque es la duda más repetida: son productos distintos, con
+
+9
+00:00:34.057 --> 00:00:39.006
+facturación separada. Pagar la suscripción no te da saldo en la API, ni al revés.
+
+10
+00:00:39.587 --> 00:00:43.993
+Para este curso basta la clave. Nadie necesita contratar una suscripción.
+
+11
+00:00:44.575 --> 00:00:48.944
+¿Y qué es una API? La puerta por la que un programa habla con el modelo, sin pasar
+
+12
+00:00:48.974 --> 00:00:52.271
+por la web del chat. La clave le dice al proveedor quién paga.
+
+13
+00:00:52.851 --> 00:00:57.815
+En tu navegador están la aplicación, que es una página web, y tu clave, guardada
+
+14
+00:00:57.845 --> 00:00:58.377
+solo ahí.
+
+15
+00:00:58.957 --> 00:01:04.228
+El proveedor, sea OpenAI, Google o Anthropic, recibe la petición y la cobra a tu
+
+16
+00:01:04.258 --> 00:01:04.692
+cuenta.
+
+17
+00:01:05.271 --> 00:01:09.974
+Y la respuesta vuelve a la aplicación, que antes de enseñártela busca las citas en
+
+18
+00:01:10.004 --> 00:01:12.167
+tu texto. Ese paso no lo hace un chat.
+
+19
+00:01:12.748 --> 00:01:16.896
+No hay ningún servidor del curso en medio. Ni yo ni la universidad vemos lo que
+
+20
+00:01:16.926 --> 00:01:18.007
+escribes ni tu clave.
+
+21
+00:01:18.588 --> 00:01:23.420
+La unidad de medida son los tokens. El modelo no lee palabras enteras: trocea el
+
+22
+00:01:23.450 --> 00:01:24.636
+texto en fragmentos.
+
+23
+00:01:25.220 --> 00:01:30.197
+«Interesado», por ejemplo, puede partirse en dos trozos. Cada modelo lo hace a su
+
+24
+00:01:30.227 --> 00:01:30.630
+manera.
+
+25
+00:01:31.210 --> 00:01:35.417
+Para hacerte una idea en castellano, una palabra es más o menos un token y un
+
+26
+00:01:35.447 --> 00:01:35.802
+tercio.
+
+27
+00:01:36.383 --> 00:01:42.054
+El texto de práctica del curso son veintiún artículos de la Ley 39/2015. Tiene unas
+
+28
+00:01:42.084 --> 00:01:45.832
+seis mil cien palabras; es decir, unos ocho mil tokens.
+
+29
+00:01:46.414 --> 00:01:50.533
+Se paga en los dos sentidos. Pagas lo que envías, que es la entrada: tus
+
+30
+00:01:50.563 --> 00:01:52.550
+instrucciones y el texto de la ley.
+
+31
+00:01:53.131 --> 00:01:57.658
+Y pagas lo que recibes, que es la salida. Como el modelo la genera trocito a
+
+32
+00:01:57.688 --> 00:01:59.876
+trocito, cuesta unas cinco veces más.
+
+33
+00:02:00.457 --> 00:02:05.533
+La consecuencia práctica: envía solo los artículos que hacen falta y pide respuestas
+
+34
+00:02:05.563 --> 00:02:08.512
+concretas. Un título de la ley, no la ley entera.
+
+35
+00:02:09.092 --> 00:02:13.365
+Los precios cambian muchísimo de un modelo a otro. En esta tabla, entre el más
+
+36
+00:02:13.395 --> 00:02:16.289
+barato y el más caro hay ochenta veces de diferencia.
+
+37
+00:02:16.870 --> 00:02:22.289
+El escalón económico, con GPT-6 Luna o Claude Haiku, sirve para explicar, resumir y
+
+38
+00:02:22.319 --> 00:02:25.112
+hacer preguntas. Es casi todo lo que harás.
+
+39
+00:02:25.693 --> 00:02:29.372
+El intermedio, para comparar temarios o leer unas bases largas.
+
+40
+00:02:29.952 --> 00:02:34.874
+El alto, para criticar un supuesto práctico. Y el máximo no hace falta para este
+
+41
+00:02:34.904 --> 00:02:35.245
+curso.
+
+42
+00:02:35.825 --> 00:02:40.618
+No te aprendas los nombres: caducan. Fíjate en las fechas que hay al pie y consulta
+
+43
+00:02:40.648 --> 00:02:42.128
+siempre la tarifa del día.

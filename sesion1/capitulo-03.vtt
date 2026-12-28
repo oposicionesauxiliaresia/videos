@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:03.307 --> 00:00:08.396
+Primer bloque: qué es un modelo de lenguaje. Lo resumo en una frase. Es una máquina
+
+2
+00:00:08.426 --> 00:00:13.391
+de continuar textos, que escribe muy bien y que, por sí sola, no consulta la ley.
+
+3
+00:00:13.971 --> 00:00:18.314
+Quédate con la segunda parte, porque explica casi todos los problemas que vas a
+
+4
+00:00:18.344 --> 00:00:19.145
+tener con ella.
+
+5
+00:00:19.726 --> 00:00:24.997
+El funcionamiento, visto desde fuera, es sencillo. Escribes un texto y el modelo te
+
+6
+00:00:25.027 --> 00:00:25.891
+devuelve otro.
+
+7
+00:00:26.473 --> 00:00:30.699
+A lo que tú escribes se le llama prompt. Aquí el encargo es explicar en cien
+
+8
+00:00:30.729 --> 00:00:34.843
+palabras el silencio administrativo, con un ejemplo de licencia municipal.
+
+9
+00:00:35.424 --> 00:00:40.352
+Y a lo que devuelve lo llamamos respuesta. Está bien redactada, suena convincente y
+
+10
+00:00:40.382 --> 00:00:41.845
+puede ser correcta. O no.
+
+11
+00:00:42.425 --> 00:00:47.135
+La calidad depende muchísimo de lo que le das. Con el texto de la ley delante,
+
+12
+00:00:47.165 --> 00:00:50.052
+responde mejor. Sin él, tira de lo que recuerda.
+
+13
+00:00:50.632 --> 00:00:55.127
+Tampoco es un buscador. Hay chats que buscan en internet, pero también se equivocan
+
+14
+00:00:55.157 --> 00:00:56.544
+al leer lo que encuentran.
+
+15
+00:00:57.123 --> 00:01:01.908
+Y otra cosa que sorprende al principio: si le haces dos veces la misma pregunta,
+
+16
+00:01:01.938 --> 00:01:04.194
+puede contestarte dos cosas distintas.
+
+17
+00:01:04.776 --> 00:01:09.814
+Vamos a mirar por dentro. Esta es, para mí, la idea más importante de la sesión.
+
+18
+00:01:10.394 --> 00:01:15.097
+El modelo escribe eligiendo la palabra siguiente, una y otra vez. Fíjate en la
+
+19
+00:01:15.127 --> 00:01:19.101
+frase: «El plazo para subsanar la solicitud es de…» ¿cuántos días?
+
+20
+00:01:19.681 --> 00:01:25.476
+Para continuarla, reparte probabilidades. Diez tiene muchas; quince, bastantes;
+
+21
+00:01:25.506 --> 00:01:30.636
+veinte, algunas. Los porcentajes son inventados, solo para ilustrarlo.
+
+22
+00:01:31.217 --> 00:01:36.078
+Lo normal es que salga «diez». Pero «quince» también encaja, y suena igual de bien.
+
+23
+00:01:36.108 --> 00:01:40.851
+Si sale «quince», el modelo no nota nada raro. Lo escribe con la misma seguridad.
+
+24
+00:01:41.432 --> 00:01:47.789
+La ley dice diez. Es el artículo 68, apartado primero, de la Ley 39/2015. En un
+
+25
+00:01:47.819 --> 00:01:51.427
+examen, esa palabra vale una pregunta entera.
+
+26
+00:01:52.007 --> 00:01:56.856
+Piensa en qué te preguntan en un test: plazos, órganos competentes, números de
+
+27
+00:01:56.886 --> 00:02:01.859
+artículo, porcentajes. Es decir, justo los datos en los que una palabra probable
+
+28
+00:02:01.889 --> 00:02:03.798
+pero equivocada te hace fallar.
+
+29
+00:02:04.378 --> 00:02:08.739
+Predecir no es consultar. Si te llevas solo una idea de hoy, que sea esta.
+
+30
+00:02:10.427 --> 00:02:15.314
+Una cosa más sobre cómo funciona, porque explica muchos sustos. ¿Un chat se acuerda
+
+31
+00:02:15.344 --> 00:02:16.557
+de lo que le dijiste?
+
+32
+00:02:17.138 --> 00:02:21.507
+Dentro de una conversación, sí. Cada vez que escribes, se le vuelve a enviar lo
+
+33
+00:02:21.537 --> 00:02:25.405
+anterior. Por eso puedes decirle «ahora con un ejemplo» y te entiende.
+
+34
+00:02:25.986 --> 00:02:30.664
+En una conversación nueva empieza de cero. Algunas aplicaciones guardan notas sobre
+
+35
+00:02:30.694 --> 00:02:33.103
+ti, pero no cuentes con ello para estudiar.
+
+36
+00:02:33.684 --> 00:02:37.920
+Y si la conversación es larguísima, empieza a perder detalle. El artículo que
+
+37
+00:02:37.950 --> 00:02:41.742
+pegaste hace una hora ya no pesa igual que lo que acabas de escribir.
+
+38
+00:02:42.323 --> 00:02:47.209
+Mi costumbre es sencilla: para cada tema, una conversación nueva y el texto pegado
+
+39
+00:02:47.239 --> 00:02:49.847
+otra vez. Es más limpio y se equivoca menos.
+
+40
+00:02:50.427 --> 00:02:55.142
+Y tiene otra ventaja. Si el martes discutiste con el modelo y acabó dándote la razón
+
+41
+00:02:55.172 --> 00:02:58.983
+en algo falso, el miércoles ese error ya no está en la conversación.

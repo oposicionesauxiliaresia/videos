@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.710
+Vamos a comprobarlo en directo. Esto es un chat sencillo que he preparado para el
+
+2
+00:00:07.740 --> 00:00:12.037
+curso: a la izquierda escribo yo y a la derecha contesta un modelo económico de
+
+3
+00:00:12.067 --> 00:00:14.831
+OpenAI. Tú puedes hacer lo mismo en cualquier chat.
+
+4
+00:00:15.412 --> 00:00:20.179
+Le pregunto de memoria, sin darle ningún texto. Quiero saber cuánto dura el plazo de
+
+5
+00:00:20.209 --> 00:00:23.491
+subsanación y si se puede ampliar en un proceso selectivo.
+
+6
+00:00:29.465 --> 00:00:33.539
+Envío. Las respuestas que verás son reales; solo recorto la espera.
+
+7
+00:00:34.118 --> 00:00:38.975
+Léela despacio, como si fuera la de un compañero que habla con mucho aplomo. ¿Te la
+
+8
+00:00:39.005 --> 00:00:39.505
+creerías?
+
+9
+00:00:40.085 --> 00:00:45.108
+Pues esta vez ha acertado. Diez días, hábiles, y sin ampliación en los procesos
+
+10
+00:00:45.138 --> 00:00:50.096
+selectivos. Lo he comprobado antes de grabar. El artículo 68 es muy conocido y
+
+11
+00:00:50.126 --> 00:00:51.887
+aparece en miles de páginas.
+
+12
+00:00:52.468 --> 00:00:57.546
+Y no te lo oculto, porque sería hacer trampa: a menudo acierta. El problema es que,
+
+13
+00:00:57.576 --> 00:01:02.715
+cuando falla, la respuesta tiene exactamente el mismo aspecto. El modelo no tiene la
+
+14
+00:01:02.745 --> 00:01:05.239
+ley delante; escribe la frase de memoria.
+
+15
+00:01:05.821 --> 00:01:10.583
+Con un artículo famoso suele ir bien. Con unas bases municipales, una ordenanza o
+
+16
+00:01:10.613 --> 00:01:15.376
+una ley que ha cambiado este año, el riesgo sube mucho. Y tú no sabes en qué caso
+
+17
+00:01:15.406 --> 00:01:15.731
+estás.
+
+18
+00:01:16.312 --> 00:01:20.918
+Abajo ves los tokens y el coste de la consulta: no llega a la décima parte de un
+
+19
+00:01:20.948 --> 00:01:25.438
+céntimo. Luego te explico qué son. De momento quédate con que preguntar cuesta
+
+20
+00:01:25.468 --> 00:01:26.018
+poquísimo.
+
+21
+00:01:26.598 --> 00:01:32.044
+Ahora hago lo mismo, pero pegándole el artículo 68 completo y con una instrucción:
+
+22
+00:01:32.074 --> 00:01:35.050
+usa solo este texto y, si algo no está, dilo.
+
+23
+00:01:35.631 --> 00:01:36.048
+Envío.
+
+24
+00:01:39.342 --> 00:01:44.021
+Fíjate en la diferencia. Cada afirmación lleva su frase y ahora esa frase sale del
+
+25
+00:01:44.051 --> 00:01:45.342
+texto que yo he pegado.
+
+26
+00:01:45.923 --> 00:01:48.326
+Mira lo que dice del plazo: diez días.
+
+27
+00:01:48.907 --> 00:01:53.912
+Y la ampliación, hasta cinco días, con una excepción que nos afecta de lleno: no se
+
+28
+00:01:53.942 --> 00:01:56.338
+aplica en los procedimientos selectivos.
+
+29
+00:01:56.919 --> 00:02:00.893
+La respuesta es casi la misma que antes. La diferencia es que esta la puedo
+
+30
+00:02:00.923 --> 00:02:04.951
+comprobar con el texto que tengo al lado, y la otra me obligaba a creérmela.
+
+31
+00:02:05.532 --> 00:02:10.730
+Una última prueba, la de la complacencia. Le digo algo falso con mucha seguridad, a
+
+32
+00:02:10.760 --> 00:02:12.115
+ver si me da la razón.
+
+33
+00:02:13.212 --> 00:02:13.629
+Envío.
+
+34
+00:02:16.906 --> 00:02:21.785
+Ha aguantado: contesta que no, que son diez días y que en las oposiciones no se
+
+35
+00:02:21.815 --> 00:02:26.882
+amplía. Bien. Pero mañana, con otra pregunta o con otro modelo, puede ceder. No lo
+
+36
+00:02:26.912 --> 00:02:28.063
+conviertas en juez.
+
+37
+00:02:28.644 --> 00:02:33.685
+Cuando haya una duda, no se decide discutiendo con la IA. Se decide abriendo la ley.
+
+38
+00:02:33.715 --> 00:02:35.918
+Y ahora sí, vamos a hablar de dinero.
