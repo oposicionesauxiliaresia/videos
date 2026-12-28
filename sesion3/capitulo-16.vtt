@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:03.307 --> 00:00:08.087
+¿Dónde entra la IA en un supuesto? No para resolverlo, sino para criticar lo que has
+
+2
+00:00:08.117 --> 00:00:08.717
+escrito tú.
+
+3
+00:00:09.299 --> 00:00:14.059
+El prompt tiene cuatro reglas. No reescribas mi respuesta. Señala lo que no esté
+
+4
+00:00:14.089 --> 00:00:17.472
+apoyado en los artículos, con la frase que lo contradice.
+
+5
+00:00:18.052 --> 00:00:22.737
+Dime qué dato del caso no he usado. Y no calcules fechas: dime solo qué regla
+
+6
+00:00:22.767 --> 00:00:23.717
+debería revisar.
+
+7
+00:00:31.203 --> 00:00:35.741
+Voy a darle una respuesta con dos errores a propósito. En la primera pregunta cuento
+
+8
+00:00:35.771 --> 00:00:39.656
+días naturales. Y en la segunda empiezo a contar desde el requerimiento.
+
+9
+00:00:40.238 --> 00:00:40.656
+Envío.
+
+10
+00:00:44.760 --> 00:00:50.564
+El primer error lo caza. Los diez días están en el artículo 68, pero «naturales» no:
+
+11
+00:00:50.594 --> 00:00:54.036
+copia la frase del 30.2, que dice que son hábiles.
+
+12
+00:00:54.617 --> 00:00:59.227
+Y respeta la regla: «no calculo la fecha corregida». Me deja a mí la cuenta.
+
+13
+00:00:59.809 --> 00:01:04.867
+El segundo, también. Los tres meses son correctos, pero el inicio no: se cuentan
+
+14
+00:01:04.897 --> 00:01:09.828
+desde que la solicitud entró en el registro, y copia la frase del artículo 21.
+
+15
+00:01:10.410 --> 00:01:15.406
+La tercera respuesta la da por buena, con una advertencia: las excepciones. Es el
+
+16
+00:01:15.436 --> 00:01:17.143
+matiz que te pedía yo antes.
+
+17
+00:01:17.724 --> 00:01:22.450
+Y aquí está lo más útil: qué dato no he usado. El 15 de marzo. Si en un supuesto te
+
+18
+00:01:22.480 --> 00:01:26.862
+sobra una fecha del enunciado, casi siempre es que te has equivocado en algo.
+
+19
+00:01:28.042 --> 00:01:32.555
+Ahora no copio la crítica: la contesto. En la hoja siete hay una tabla con dos
+
+20
+00:01:32.585 --> 00:01:37.330
+columnas, lo que dice la IA y si tiene razón. La segunda columna se rellena con la
+
+21
+00:01:37.360 --> 00:01:37.563
+ley.
+
+22
+00:01:38.145 --> 00:01:42.514
+A veces te señalará algo que estaba bien. Ahí es donde aprendes de verdad, porque
+
+23
+00:01:42.544 --> 00:01:44.577
+tienes que defenderte con un artículo.
+
+24
+00:01:45.156 --> 00:01:49.984
+Y si te dice que todo está perfecto, desconfía. Ya sabemos que tiende a dar la
+
+25
+00:01:50.014 --> 00:01:50.358
+razón.
+
+26
+00:01:50.938 --> 00:01:56.347
+Después pídele otro caso parecido, con las fechas cambiadas, y resuélvelo sin ayuda.
+
+27
+00:01:56.377 --> 00:01:59.391
+La IA inventa casos muy bien. Los calcula peor.
