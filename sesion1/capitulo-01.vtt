@@ -1,35 +1,35 @@
 WEBVTT
 
 1
-00:00:03.307 --> 00:00:08.108
+00:00:03.304 --> 00:00:08.105
 Hola, soy Fernando Borrás, profesor de la Universidad Miguel Hernández de Elche. Te
 
 2
-00:00:08.138 --> 00:00:12.939
+00:00:08.135 --> 00:00:12.936
 doy la bienvenida al curso de preparación de oposiciones de auxiliar administrativo
 
 3
-00:00:12.969 --> 00:00:14.569
+00:00:12.966 --> 00:00:14.566
 con inteligencia artificial.
 
 4
-00:00:15.148 --> 00:00:19.957
+00:00:15.148 --> 00:00:19.956
 Si estás aquí, seguramente preparas una plaza del Estado, de la Generalitat o de un
 
 5
-00:00:19.987 --> 00:00:24.504
+00:00:19.986 --> 00:00:24.503
 ayuntamiento. Quizá varias a la vez. Tienes un temario largo, poco tiempo y la
 
 6
-00:00:24.534 --> 00:00:28.993
+00:00:24.533 --> 00:00:28.992
 sensación de que la IA podría ayudarte, pero no sabes hasta qué punto fiarte.
 
 7
-00:00:29.575 --> 00:00:33.981
+00:00:29.574 --> 00:00:33.980
 De eso va este curso: de usar la IA para estudiar mejor y de no tragarte sus
 
 8
-00:00:34.011 --> 00:00:36.900
+00:00:34.010 --> 00:00:36.899
 errores. Porque los comete, y con mucha seguridad.
 
 9
@@ -41,71 +41,71 @@ También te digo lo que no es. No sustituye el estudio del temario y no garantiz
 plaza. Eso no lo puede prometer nadie.
 
 11
-00:00:44.891 --> 00:00:50.159
+00:00:44.891 --> 00:00:50.160
 Este es el portal: oposicionesauxiliaresia punto github punto io. Aquí tienes el
 
 12
-00:00:50.189 --> 00:00:54.399
+00:00:50.190 --> 00:00:54.400
 programa, las presentaciones, las aplicaciones y los materiales.
 
 13
-00:00:54.980 --> 00:00:59.882
+00:00:54.982 --> 00:00:59.884
 Son cuatro sesiones. En la primera ponemos las bases: qué es la IA, cuánto cuesta y
 
 14
-00:00:59.912 --> 00:01:01.486
+00:00:59.914 --> 00:01:01.488
 cómo comprobar lo que dice.
 
 15
-00:01:02.067 --> 00:01:06.797
+00:01:02.068 --> 00:01:06.798
 En la segunda vamos al boletín. Buscaremos convocatorias, leeremos unas bases y
 
 16
-00:01:06.827 --> 00:01:08.544
+00:01:06.828 --> 00:01:08.545
 veremos qué temas se repiten.
 
 17
-00:01:09.125 --> 00:01:13.854
+00:01:09.125 --> 00:01:13.853
 En la tercera pasamos del temario al examen: analizaremos preguntas oficiales,
 
 18
-00:01:13.884 --> 00:01:16.904
+00:01:13.883 --> 00:01:16.903
 crearemos las nuestras y resolveremos un supuesto.
 
 19
-00:01:17.486 --> 00:01:22.223
+00:01:17.483 --> 00:01:22.221
 Y en la cuarta trabajaremos con OráculoAuxiliar, que reúne todo lo anterior: tu
 
 20
-00:01:22.253 --> 00:01:24.637
+00:01:22.251 --> 00:01:24.635
 plan, tu entrenamiento y tus simulacros.
 
 21
-00:01:25.219 --> 00:01:30.199
+00:01:25.217 --> 00:01:30.197
 Más abajo están las aplicaciones. Se abren en el navegador, sin instalar nada.
 
 22
-00:01:30.781 --> 00:01:35.482
+00:01:30.779 --> 00:01:35.481
 Y en materiales tienes el cuaderno del opositor, un documento de Word con las hojas
 
 23
-00:01:35.512 --> 00:01:39.871
+00:01:35.511 --> 00:01:39.870
 de trabajo de las cuatro sesiones. Descárgalo ya, porque lo vamos a usar hoy.
 
 24
-00:01:41.054 --> 00:01:45.385
+00:01:41.052 --> 00:01:45.383
 Abro la presentación de hoy. Tú también puedes abrirla y tenerla al lado del vídeo.
 
 25
-00:01:45.965 --> 00:01:50.560
+00:01:45.965 --> 00:01:50.559
 Las cuatro sesiones siguen un mismo hilo: tus oposiciones. Cada una termina con un
 
 26
-00:01:50.590 --> 00:01:52.872
+00:01:50.589 --> 00:01:52.871
 material tuyo que se usa en la siguiente.
 
 27
-00:01:53.452 --> 00:01:57.721
+00:01:53.453 --> 00:01:57.721
 Por eso te pido que trabajes con las convocatorias que preparas de verdad. Si
 
 28
@@ -117,37 +117,37 @@ todavía no has elegido ninguna, usa la del Estado, que será nuestro ejemplo to
 curso.
 
 30
-00:02:03.272 --> 00:02:05.595
+00:02:03.271 --> 00:02:05.593
 Al acabar esta sesión tendrás tres cosas.
 
 31
-00:02:06.175 --> 00:02:10.988
+00:02:06.174 --> 00:02:10.986
 La primera, tu clave de IA, con un saldo pequeño, un tope de gasto y la recarga
 
 32
-00:02:11.018 --> 00:02:12.153
+00:02:11.016 --> 00:02:12.151
 automática apagada.
 
 33
-00:02:12.734 --> 00:02:17.744
+00:02:12.725 --> 00:02:17.734
 La segunda, tu ficha de opositor: qué preparas, cuántas horas tienes de verdad y qué
 
 34
-00:02:17.774 --> 00:02:18.584
+00:02:17.764 --> 00:02:18.574
 se te resiste.
 
 35
-00:02:19.165 --> 00:02:24.066
+00:02:19.149 --> 00:02:24.049
 Y la tercera, la más importante: una respuesta de la IA sobre una ley, corregida por
 
 36
-00:02:24.096 --> 00:02:26.120
+00:02:24.079 --> 00:02:26.103
 ti con el texto del BOE en la mano.
 
 37
-00:02:26.701 --> 00:02:31.415
+00:02:26.679 --> 00:02:31.392
 Cuando te pida que hagas algo, para el vídeo y hazlo. Se aprende mucho más así que
 
 38
-00:02:31.445 --> 00:02:32.862
+00:02:31.422 --> 00:02:32.839
 viéndome a mí. Empezamos.
